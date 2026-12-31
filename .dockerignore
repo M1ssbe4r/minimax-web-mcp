@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+minimax-mcp.env
+.local-auth/
+
+.DS_Store

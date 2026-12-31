@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+minimax-mcp.env
+
+.local-auth/
+
+.DS_Store
